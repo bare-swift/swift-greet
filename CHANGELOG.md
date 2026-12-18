@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-18
+
 ### Changed
 - Dropped the Foundation import; whitespace trimming now uses the stdlib `Character.isWhitespace`. The demo package is now Foundation-free like the rest of the ecosystem.
 
